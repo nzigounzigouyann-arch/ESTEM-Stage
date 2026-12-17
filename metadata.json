@@ -1,0 +1,6 @@
+{
+  "name": "ESTEM Stages — Guichet & Messagerie",
+  "description": "Plateforme de gestion des dossiers de stage, messagerie directe étudiant et suivi administratif pour ESTEM Casablanca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
